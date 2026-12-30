@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 280" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#142953"/><stop offset="1" stop-color="#487eb9"/></linearGradient></defs>
+<path fill="url(#sky)" d="M0 0H320V280H0Z"/>
+<circle cx='220' cy='78' r='33' fill='#a8c7e8'/><path d='M0 155 Q80 125 160 158 T320 151 V280H0Z' fill='#487eb9'/><path d='M0 195 Q80 155 160 192 T320 180 V280H0Z' fill='#142953'/><path d='M0 223 Q80 190 160 224 T320 211' fill='none' stroke='#a8c7e8' stroke-width='3' opacity='.65'/>
+</svg>

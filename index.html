@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoundSpace - Music Home</title>
+    <link rel="stylesheet" href="soundspace.css">
+</head>
+<body>
+    <div class="page">
+
+        <!-- Left navigation -->
+        <div class="sidebar">
+            <div class="brand">
+                <div class="brand-icon"><img class="icon" src="icons/music.png" alt=""></div>
+                SoundSpace
+            </div>
+
+            <div class="menu">
+                <a class="selected" href="#home"><img class="icon" src="icons/home.png" alt=""> &nbsp; Home</a>
+                <a href="#popular"><img class="icon" src="icons/explore.png" alt=""> &nbsp; Explore</a>
+                <a href="#mixes"><img class="icon" src="icons/library.png" alt=""> &nbsp; Your Library</a>
+            </div>
+
+            <div class="library">
+                <h2>Your playlists</h2>
+
+                <a href="#mixes">
+                    <div class="small-icon"><img class="icon" src="icons/heart.png" alt=""></div> Liked Songs
+                </a>
+
+                <a href="#night">
+                    <div class="small-icon"><img class="icon" src="icons/music.png" alt=""></div> Night Drive
+                </a>
+
+                <a href="#ocean">
+                    <div class="small-icon"><img class="icon" src="icons/music.png" alt=""></div> Ocean Air
+                </a>
+
+                <a href="#paper">
+                    <div class="small-icon"><img class="icon" src="icons/music.png" alt=""></div> Paper Moon
+                </a>
+
+                <a href="#green">
+                    <div class="small-icon"><img class="icon" src="icons/music.png" alt=""></div> Green Room
+                </a>
+            </div>
+
+            <p class="sidebar-note">College web design project</p>
+        </div>
+
+        <!-- Main home page -->
+        <div class="main" id="home">
+
+            <div class="topbar">
+                <p class="top-label">Music home</p>
+
+                <div class="profile">
+                    <div class="avatar">S</div>
+                    Student
+                </div>
+            </div>
+
+            <!-- Featured playlist -->
+            <div class="hero">
+                <div class="hero-text">
+                    <p class="eyebrow">FEATURED PLAYLIST</p>
+                    <h1>Midnight Frequencies</h1>
+
+                    <p class="hero-description">
+                        Late-night city sounds, dreamy rhythms
+                        and a little neon energy.
+                    </p>
+
+                    <a class="hero-link" href="#popular">
+                        Explore playlists &nbsp; <img class="icon" src="icons/arrow.png" alt="">
+                    </a>
+                </div>
+
+                <div class="hero-image">
+                    <img src="images/city-sunset.svg"
+                         alt="Illustration of a city at sunset">
+                </div>
+            </div>
+
+            <!-- Popular playlists -->
+            <div class="section" id="popular">
+
+                <div class="section-heading">
+                    <h2>Popular playlists</h2>
+                    <div class="section-label">Made for you</div>
+                </div>
+
+                <div class="cards">
+
+                    <div class="card" id="night">
+                        <img src="images/night-drive.svg"
+                             alt="Night Drive cover">
+                        <h3>Night Drive</h3>
+                        <p>Neon lights and midnight moods.</p>
+                    </div>
+
+                    <div class="card" id="ocean">
+                        <img src="images/ocean-air.svg"
+                             alt="Ocean Air cover">
+                        <h3>Ocean Air</h3>
+                        <p>Calm waves and coastal sounds.</p>
+                    </div>
+
+                    <div class="card" id="paper">
+                        <img src="images/paper-moon.svg"
+                             alt="Paper Moon cover">
+                        <h3>Paper Moon</h3>
+                        <p>Soft melodies for quiet evenings.</p>
+                    </div>
+
+                    <div class="card">
+                        <img src="images/desert-radio.svg"
+                             alt="Desert Radio cover">
+                        <h3>Desert Radio</h3>
+                        <p>Warm tones and open skies.</p>
+                    </div>
+
+                    <div class="card" id="green">
+                        <img src="images/green-room.svg"
+                             alt="Green Room cover">
+                        <h3>Green Room</h3>
+                        <p>Fresh sounds for focused days.</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- More playlists -->
+            <div class="section" id="mixes">
+
+                <div class="section-heading">
+                    <h2>More to explore</h2>
+                    <div class="section-label">Daily mixes</div>
+                </div>
+
+                <div class="cards">
+
+                    <div class="card">
+                        <img src="images/city-lights.svg"
+                             alt="City Lights cover">
+                        <h3>City Lights</h3>
+                        <p>Urban beats and bright nights.</p>
+                    </div>
+
+                    <div class="card">
+                        <img src="images/blue-hour.svg"
+                             alt="Blue Hour cover">
+                        <h3>Blue Hour</h3>
+                        <p>Ambient sounds for the evening.</p>
+                    </div>
+
+                    <div class="card">
+                        <img src="images/soft-focus.svg"
+                             alt="Soft Focus cover">
+                        <h3>Soft Focus</h3>
+                        <p>Gentle tracks for study time.</p>
+                    </div>
+
+                    <div class="card">
+                        <img src="images/sunset-club.svg"
+                             alt="Sunset Club cover">
+                        <h3>Sunset Club</h3>
+                        <p>Golden-hour listening vibes.</p>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Visual player preview -->
+    <div class="player">
+
+        <div class="track">
+            <img src="images/night-drive.svg" alt="">
+
+            <div>
+                <h3>Night Drive</h3>
+                <p>SoundSpace Studio</p>
+            </div>
+        </div>
+
+        <div class="player-center">
+
+            <div class="controls"><img class="icon" src="icons/shuffle.png" alt=""><img class="icon" src="icons/previous.png" alt=""><span class="play"><img class="icon" src="icons/play.png" alt=""></span><img class="icon" src="icons/next.png" alt=""><img class="icon" src="icons/repeat.png" alt=""></div>
+
+            <div class="progress">
+                <div>1:24</div>
+
+                <div class="bar">
+                    <div class="fill"></div>
+                </div>
+
+                <div>3:48</div>
+            </div>
+
+        </div>
+
+        <p class="preview">Player preview</p>
+
+    </div>
+</body>
+</html>
+
+
